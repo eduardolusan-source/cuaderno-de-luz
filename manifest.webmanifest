@@ -1,0 +1,17 @@
+{
+  "name": "Cuaderno de luz",
+  "short_name": "Cuaderno",
+  "description": "Curso de fotografía con la Sony α7 IV: módulos, simuladores, rutas de menú y tarjeta de bolsillo, también sin señal.",
+  "lang": "es-MX",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1b1b1b",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
